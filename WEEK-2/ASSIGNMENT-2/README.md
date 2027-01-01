@@ -147,19 +147,22 @@ The simulation completion condition is:
 
 The screenshot below shows the TL-Verilog source code and the corresponding Makerchip simulation signals.
 
-![Makerchip code and simulation overview](images/CODE.webp)
+![Makerchip code and simulation overview]<img width="1920" height="1020" alt="CODE" src="https://github.com/user-attachments/assets/f4c5ce5a-88ab-4ab6-bb1d-3884756ff7b3" />
+
 
 ### 6.2 Simulation Waveform
 
 The waveform shows the input operands and calculated outputs. The expected steady-state values are `$Z = 0x28` and `$Y = 0x0208`.
 
-![Makerchip simulation waveform](images/WAVE_FORM.webp)
+![Makerchip simulation waveform]<img width="1920" height="1020" alt="WAVE_FORM" src="https://github.com/user-attachments/assets/c10a742d-4cfa-4785-9191-9bdebde97769" />
+
 
 ### 6.3 Pipeline Diagram
 
 The Makerchip diagram shows the `/top` module containing the `|calc` pipeline, with input signals at stage `@0` and the arithmetic/output logic at stage `@1`.
 
-![Makerchip pipeline diagram](images/DIAGRAM.webp)
+![Makerchip pipeline diagram]<img width="1920" height="1020" alt="DIAGRAM" src="https://github.com/user-attachments/assets/66f57b73-76f4-4c7b-94dd-f020e0387b21" />
+
 
 ## 7. Conclusion
 
